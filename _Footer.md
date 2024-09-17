@@ -1,1 +1,1 @@
-***[中文目录点这里](https://github.com/mentalfl0w/RibbonUI/blob/main/documents/menu(zh-cn).md)***
+©️2023-2024 Made by mentalfl0w.
