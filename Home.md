@@ -1,5 +1,5 @@
 Welcome to the RibbonUI wiki!
 
-[English Menu](https://github.com/mentalfl0w/RibbonUI/wiki/API-Reference-Documents-Menu)
+[English Menu](https://doc.ourdocs.cn/docs/menu_page/)
 
-[中文目录](https://github.com/mentalfl0w/RibbonUI/blob/main/documents/menu(zh-cn).md)
+[中文目录](https://doc.ourdocs.cn/zh-cn/docs/menu_page/)
