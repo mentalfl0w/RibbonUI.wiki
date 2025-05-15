@@ -1,1 +1,1 @@
-©️2023-2024 Made by mentalfl0w.
+©️2023-2025 Made by mentalfl0w.
